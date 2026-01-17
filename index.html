@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пробки Москвы | Июль 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #fdf6f0;
+            --card-bg: #ffffff;
+            --accent-soft: #d4e2d4;
+            --accent-warm: #f9d9ca;
+            --text-main: #5a5a5a;
+            --text-header: #4a4a4a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            height: 60vh;
+            background: linear-gradient(135deg, #f9d9ca 0%, #d4e2d4 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: var(--text-header);
+            margin-bottom: 10px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: -50px auto 50px;
+            padding: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: var(--text-header);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--accent-soft);
+            display: inline-block;
+        }
+
+        .price-tag {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #88a088;
+        }
+
+        .days-table-container {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: var(--accent-soft);
+            color: var(--text-header);
+            border-radius: 5px;
+        }
+
+        .highlight {
+            background-color: #fff4e6;
+            font-weight: bold;
+        }
+
+        .reason-box {
+            margin-top: 40px;
+            padding: 20px;
+            background: var(--accent-warm);
+            border-radius: 15px;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Москва: Июль 2025</h1>
+    <p>Дорожный след: Потери от пробок в Москве за июль 2025</p>
+</header>
+
+<div class="container">
+    <div class="stats-grid">
+        <div class="card">
+            <h3>Убытки города</h3>
+            <p>За июль 2025 года пробки обошлись бюджету страны в:</p><p class="price-tag">₽ 42.5 млрд</p>
+        </div>
+        <div class="card">
+            <h3>Время в пути</h3>
+            <p>В среднем каждый москвич потерял в пробках за месяц:</p>
+            <p class="price-tag">28 часов</p>
+        </div>
+        <div class="card">
+            <h3>Средний балл</h3>
+            <p>Июльская жара и ремонты дорог держали планку в:</p>
+            <p class="price-tag">6.4 балла</p>
+        </div>
+    </div>
+
+    <div class="days-table-container">
+        <h2>Средняя загруженность по дням недели</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>День недели</th>
+                    <th>Утренний пик</th>
+                    <th>Вечерний пик</th>
+                    <th>Особенности</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Понедельник</td>
+                    <td>7 баллов</td>
+                    <td>6 баллов</td>
+                    <td>Тяжелое утро, все возвращаются в ритм.</td>
+                </tr>
+                <tr>
+                    <td>Вторник - Четверг</td>
+                    <td>6 баллов</td>
+                    <td>7 баллов</td>
+                    <td>Стабильная рабочая загрузка.</td>
+                </tr>
+                <tr class="highlight">
+                    <td>Пятница</td>
+                    <td>5 баллов</td>
+                    <td>9 баллов</td>
+                    <td>Максимальные заторы из-за выезда за город.</td>
+                </tr>
+                <tr>
+                    <td>Суббота</td>
+                    <td>3 балла</td>
+                    <td>5 баллов</td>
+                    <td>Поездки в ТЦ и парки.</td>
+                </tr>
+                <tr>
+                    <td>Воскресенье</td>
+                    <td>2 балла</td>
+                    <td>6 баллов</td>
+                    <td>Вечерний наплыв дачников в сторону центра.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="reason-box">
+            <strong>Почему Пятница бьет рекорды?</strong> В июле 2025 года пятница стала самым сложным днем. Основная причина — массовый выезд москвичей на дачи и загородный отдых. Пробки на выездах начинались уже с 14:00.
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025-2026 ГБОУ № 1987 </p>
+</footer>
+
+</body>
+</html>
